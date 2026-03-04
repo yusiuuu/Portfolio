@@ -11,7 +11,7 @@ import { ArrowRight, Download, Terminal, Cpu, Network, Database } from "lucide-r
 const FEATURED_PROJECTS = [
   {
     title: "Pan India Bus Routes Optimization",
-    description: "Engineered a production-grade AI-powered Transport Intelligence Platform that predicts travel time (R² ≈ 0.91), estimates delay risk, and recommends optimal connected routes using graph algorithms. Integrated a microservice architecture with a Python ML service, NestJS backend, Next.js dashboard, Google Maps visualization, and Gemini-powered natural language route explanations.",
+    description: "Engineered a full-stack AI-powered Transport Intelligence Platform that predicts travel time (R² ≈ 0.91), estimates delay risk, and recommends optimal connected routes using graph algorithms. Integrated a microservice architecture with a Python ML service, NestJS backend, Next.js dashboard, Google Maps visualization, and Gemini-powered natural language route explanations.",
     image: "/images/project-images/Pan India Bus Route Optimizer.png",
     tags: ["Next.js", "NestJS", "FastAPI", "Scikit-learn", "PostgreSQL", "Docker", "Redis", "Google Maps API", "Gemini API"],
     githubUrl: "https://github.com/yusiuuu/BusAI",
@@ -69,11 +69,11 @@ export default function Home() {
               Mohammed Yusuf
             </h1>
             <h2 className="text-3xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-8 text-text-muted">
-              Systems. Scale. Execution.
+              CS Student & Emerging Developer
             </h2>
 
             <p className="text-lg md:text-xl text-text-muted max-w-2xl mx-auto lg:mx-0 mb-10 leading-relaxed">
-              Software engineer focused on backend architecture, applied AI, and real-world IoT systems — turning complex problems into production-ready solutions.
+              Passionate Computer Science student focused on learning backend architecture, applied AI, and exploring real-world IoT systems through hands-on projects.
             </p>
 
             <div className="flex flex-wrap justify-center lg:justify-start gap-4">
@@ -122,15 +122,15 @@ export default function Home() {
             </div>
 
             <p>
-              I’m a software developer focused on building scalable, real-world systems.
-              I work across backend development, cloud-integrated applications, and data-driven solutions, with a strong emphasis on clean architecture and performance.
+              I’m a Computer Science student deeply interested in building practical, scalable systems.
+              My academic journey and side projects focus on backend development, cloud applications, and data-driven solutions, where I emphasize learning clean architecture and continuous improvement.
             </p>
             <p>
-              Alongside software development, I’ve built IoT-based monitoring platforms and integrated hardware sensors with cloud services to create real-time data pipelines.
-              I also apply AI/ML concepts where they make practical sense — from optimization logic to intelligent classification systems — rather than using them as buzzwords.
+              Outside of my coursework, I’ve experimented with IoT-based monitoring platforms and integrated hardware sensors with cloud services.
+              I also love applying AI/ML concepts to practical use cases — from optimization logic to intelligent classification — constantly expanding my technical skill set.
             </p>
             <p className="font-medium text-white">
-              My approach is simple: design solid systems, write maintainable code, and ship solutions that solve actual problems.
+              My core philosophy: write clean code, learn modern technologies, and build projects that solve actual problems while growing as an engineer.
             </p>
           </div>
 
@@ -144,7 +144,7 @@ export default function Home() {
                   System Design & APIs
                 </h3>
                 <p className="text-sm text-text-muted font-light leading-relaxed">
-                  Building structured backend services and APIs with attention to scalability, clean architecture, and real-world constraints.
+                  Learning to build structured backend services and APIs, focusing on clean architecture and practical project constraints.
                 </p>
               </div>
 

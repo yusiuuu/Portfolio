@@ -44,9 +44,7 @@ const SKILLS = [
     { name: "Postman", percentage: 75, icon: <SiPostman size={40} className="text-orange-500 group-hover:text-white transition-colors duration-500" />, color: "#FF6C37" },
 ];
 
-const splitIndex = Math.ceil(SKILLS.length / 2);
-const firstRow = SKILLS.slice(0, splitIndex);
-const secondRow = SKILLS.slice(splitIndex);
+
 
 export function SkillsSection() {
     return (
@@ -79,49 +77,13 @@ export function SkillsSection() {
                 <div className="w-24 h-1 bg-gradient-to-r from-accent-purple to-accent-teal mx-auto mt-8 rounded-full shadow-[0_0_10px_rgba(0,240,255,0.5)]" />
             </div>
 
-            <div className="flex flex-col gap-16 relative z-10">
-                {/* First Marquee Row */}
-                <div className="flex overflow-hidden relative w-full group">
-                    <div className="absolute inset-y-0 left-0 w-32 bg-gradient-to-r from-primary-base to-transparent z-10 pointer-events-none" />
-                    <div className="absolute inset-y-0 right-0 w-32 bg-gradient-to-l from-primary-base to-transparent z-10 pointer-events-none" />
-
-                    <motion.div
-                        className="flex gap-8 whitespace-nowrap min-w-max py-4"
-                        animate={{ x: ["0%", "-50%"] }}
-                        transition={{
-                            duration: 40,
-                            ease: "linear",
-                            repeat: Infinity,
-                        }}
-                    >
-                        {[...firstRow, ...firstRow].map((skill, index) => (
-                            <div key={`${skill.name}-row1-${index}`} className="w-[280px]">
-                                <SkillCard {...skill} index={index} />
-                            </div>
-                        ))}
-                    </motion.div>
-                </div>
-
-                {/* Second Marquee Row (Reverse Direction) */}
-                <div className="flex overflow-hidden relative w-full group">
-                    <div className="absolute inset-y-0 left-0 w-32 bg-gradient-to-r from-primary-base to-transparent z-10 pointer-events-none" />
-                    <div className="absolute inset-y-0 right-0 w-32 bg-gradient-to-l from-primary-base to-transparent z-10 pointer-events-none" />
-
-                    <motion.div
-                        className="flex gap-8 whitespace-nowrap min-w-max py-4"
-                        animate={{ x: ["-50%", "0%"] }}
-                        transition={{
-                            duration: 40,
-                            ease: "linear",
-                            repeat: Infinity,
-                        }}
-                    >
-                        {[...secondRow, ...secondRow].map((skill, index) => (
-                            <div key={`${skill.name}-row2-${index}`} className="w-[280px]">
-                                <SkillCard {...skill} index={index} />
-                            </div>
-                        ))}
-                    </motion.div>
+            <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8">
+                <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6 justify-center">
+                    {SKILLS.map((skill, index) => (
+                        <div key={skill.name} className="w-full">
+                            <SkillCard {...skill} index={index} />
+                        </div>
+                    ))}
                 </div>
             </div>
 
